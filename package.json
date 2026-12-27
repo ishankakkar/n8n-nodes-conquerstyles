@@ -1,0 +1,21 @@
+{
+  "name": "n8n-nodes-conquerstyles",
+  "version": "0.1.0",
+  "description": "Search and take ConquerStyles pieces, check a page, watch uptime and read a site's weekly numbers from n8n.",
+  "license": "MIT",
+  "bugs": { "url": "https://conquerstyles.com/support/" },
+  "author": { "name": "BuyLifetimeApps", "email": "support@conquerstyles.com" },
+  "homepage": "https://conquerstyles.com",
+  "repository": { "type": "git", "url": "git+https://github.com/ishankakkar/n8n-nodes-conquerstyles.git" },
+  "keywords": ["n8n-community-node-package", "conquerstyles", "design", "uptime", "analytics"],
+  "files": ["dist"],
+  "scripts": { "build": "node build.mjs", "test": "node --test" },
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "strict": true,
+    "credentials": ["dist/credentials/ConquerStylesApi.credentials.js"],
+    "nodes": ["dist/nodes/ConquerStyles/ConquerStyles.node.js", "dist/nodes/ConquerStyles/ConquerStylesTrigger.node.js"]
+  },
+  "devDependencies": { "@types/node": "^22.0.0", "typescript": "^5.9.0" },
+  "peerDependencies": { "n8n-workflow": "*" }
+}
