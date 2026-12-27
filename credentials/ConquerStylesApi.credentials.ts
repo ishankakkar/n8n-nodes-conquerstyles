@@ -5,7 +5,7 @@ export class ConquerStylesApi implements ICredentialType {
 
   displayName = 'ConquerStyles API';
 
-  icon: Icon = 'file:../nodes/ConquerStyles/conquerstyles.svg';
+  icon: Icon = { light: 'file:../nodes/ConquerStyles/conquerstyles.svg', dark: 'file:../nodes/ConquerStyles/conquerstyles.dark.svg' };
 
   documentationUrl = 'https://conquerstyles.com';
 

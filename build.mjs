@@ -27,5 +27,5 @@ for (const [from, to] of [['plain.js', 'client.js'], ['core.js', 'core.js']]) {
   if (/jsonrpc|tools\/call/i.test(made.outputText)) throw new Error(`${from} speaks MCP`);
   fs.writeFileSync(at('dist', to), made.outputText);
 }
-fs.copyFileSync(at('nodes', 'ConquerStyles', 'conquerstyles.svg'), at('dist', 'nodes', 'ConquerStyles', 'conquerstyles.svg'));
+for (const f of ['conquerstyles.svg', 'conquerstyles.dark.svg']) fs.copyFileSync(at('nodes', 'ConquerStyles', f), at('dist', 'nodes', 'ConquerStyles', f));
 console.log('built dist/');

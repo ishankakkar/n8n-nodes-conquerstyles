@@ -9,7 +9,7 @@ export class ConquerStyles implements INodeType {
   description: INodeTypeDescription = {
     displayName: 'ConquerStyles',
     name: 'conquerStyles',
-    icon: 'file:conquerstyles.svg',
+    icon: { light: 'file:conquerstyles.svg', dark: 'file:conquerstyles.dark.svg' },
     group: ['transform'],
     version: 1,
     subtitle: '={{$parameter["operation"] + ": " + $parameter["resource"]}}',
@@ -65,7 +65,7 @@ export class ConquerStyles implements INodeType {
         ],
         default: 'weekly',
       },
-      { displayName: 'Search For', name: 'query', type: 'string', default: '', placeholder: 'e.g. pricing for a bakery', displayOptions: show('item', ['search']) },
+      { displayName: 'Search For', name: 'query', type: 'string', required: true, default: '', placeholder: 'e.g. pricing for a bakery', displayOptions: show('item', ['search']) },
       { displayName: 'Item ID', name: 'itemId', type: 'string', required: true, default: '', description: 'The ID a search gives', displayOptions: show('item', ['get']) },
       {
         displayName: 'Allow Spending Credits',

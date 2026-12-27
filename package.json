@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-conquerstyles",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Search and take ConquerStyles pieces, check a page, watch uptime and read a site's weekly numbers from n8n.",
   "license": "MIT",
   "bugs": { "url": "https://conquerstyles.com/support/" },

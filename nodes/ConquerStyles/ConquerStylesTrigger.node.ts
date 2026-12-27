@@ -9,7 +9,7 @@ export class ConquerStylesTrigger implements INodeType {
   description: INodeTypeDescription = {
     displayName: 'ConquerStyles Trigger',
     name: 'conquerStylesTrigger',
-    icon: 'file:conquerstyles.svg',
+    icon: { light: 'file:conquerstyles.svg', dark: 'file:conquerstyles.dark.svg' },
     group: ['trigger'],
     version: 1,
     subtitle: '={{$parameter["events"].join(", ")}}',
@@ -44,6 +44,7 @@ export class ConquerStylesTrigger implements INodeType {
         displayName: 'Ask at Most Every (Minutes)',
         name: 'everyMinutes',
         type: 'number',
+        required: true,
         typeOptions: { minValue: 5 },
         default: 30,
         description: 'Each time the service is asked it counts as one call of your plan, however often this workflow polls',
